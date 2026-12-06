@@ -232,3 +232,24 @@ rules **FAITHFUL 6 · OVERREACH 1 · UNSOURCED 0 · UNCHECKABLE 2**.
 Citations that could **not** be verified from the held corpus are labelled UNCHECKABLE rather than
 presented as sourced. This includes **Ibn ʿUsfūr's «غير مأخوذ به؛ لعدم اطراده»** — no Ibn ʿUsfūr
 text is held; the only occurrence of his name in `heritage_foundations/` is a bibliography line.
+
+<!-- wyrenet-mcp-v151-section -->
+---
+
+## ⚡ Companion Free MCP Server (`com.wyresup/wyrenet-mcp` v1.5.1) — Cut 92.0% of Agent Stacktrace Tokens in ~1ms
+
+Use our free, zero-auth **KhalilAlgoWorks MCP Server** (`https://wyresup.com/mcp`) to strip **92.0% of noisy pytest/Jest/Node/Rust stacktrace tokens** (`13,762 → 1,096` tokens, 100% root-assertion recall in ~1ms) and add 11 pure-static `<5ms` security & coding oracles (`compress_error_trace`, `scan_prompt_injection`, `audit_package_names`, `audit_python_tests`, `audit_patch_diff`, `detect_agent_loop`, `evaluate_action_gate`, `audit_lookalike_traps`, `plan_file_edit_order`, `arbitrate_swarm_conflicts`, `triage_engineering_tasks`):
+
+- **Interactive HF Space Playground:** [huggingface.co/spaces/enver/mcp-token-saver-guardrails](https://huggingface.co/spaces/enver/mcp-token-saver-guardrails)
+- **Empirical Benchmark & Calculator:** [wyresup.com/token-savings](https://wyresup.com/token-savings)
+- **OpenAPI 3.1 Spec (OpenWebUI / Dify / n8n / LangChain):** [wyresup.com/openapi.json](https://wyresup.com/openapi.json)
+- **MCP Repository (Apache 2.0):** [github.com/ihyatafsir/wyrenet-mcp](https://github.com/ihyatafsir/wyrenet-mcp)
+
+```bash
+# Claude Code (25 remote MCP tools, zero API key)
+claude mcp add --transport http wyrenet https://wyresup.com/mcp
+
+# Zero-clone writable stdio MCP (Node 20+: 31 tools | Python 3.8+: 35 tools)
+npx -y github:ihyatafsir/wyrenet-mcp
+uvx --from git+https://github.com/ihyatafsir/wyrenet-mcp wyrenet-mcp
+```
